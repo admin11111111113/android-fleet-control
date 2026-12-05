@@ -1,0 +1,11 @@
+{
+  "server_url": "https://fleet-control.example.workers.dev",
+  "fleet_id": "fleet1",
+  "api_token": "",
+  "firebase_cred": "",
+  "firebase_db_url": "",
+  "restart_script": "start_fleet.bat",
+  "state_interval_sec": 30,
+  "ping_interval_sec": 10,
+  "poll_interval_sec": 3
+}

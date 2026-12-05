@@ -1,0 +1,13 @@
+{
+  "groups": [
+    {"id": "group_a", "label": "Group A", "color": "#16a34a", "scroll": "down"},
+    {"id": "group_b", "label": "Group B", "color": "#2563eb", "scroll": "up"}
+  ],
+  "tz_offset_hours": 0,
+  "browser_package": "com.kiwibrowser.browser",
+  "browser_activity": "org.chromium.chrome.browser.ChromeTabbedActivity",
+  "clear_tabs_with_root": true,
+  "url_prefix": "https://",
+  "auto_entry_delay": [30, 180],
+  "monitor_interval_sec": 30
+}

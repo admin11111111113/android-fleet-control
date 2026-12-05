@@ -2,6 +2,15 @@ name = "fleet-control"
 main = "src/index.js"
 compatibility_date = "2026-10-01"
 
+[vars]
+FLEET_IDS = "fleet1,fleet2"
+# Optional Firebase command transport (also set the FB_SA secret):
+# FB_DB_URL = "https://<your-project>-default-rtdb.firebaseio.com"
+
+# Secrets (wrangler secret put ...):
+#   API_TOKEN  bearer token required on /fleet/* (recommended)
+#   FB_SA      Firebase service-account JSON (only with FB_DB_URL)
+
 [[durable_objects.bindings]]
 name = "HUB"
 class_name = "FleetHub"

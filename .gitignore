@@ -1,4 +1,10 @@
 __pycache__/
 *.json
+!*.example.json
+*.tmp
+devices/
+results/
+logs/
 screenshots/
 .wrangler/
+node_modules/
